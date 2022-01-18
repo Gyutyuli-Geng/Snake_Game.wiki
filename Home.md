@@ -12,7 +12,7 @@ and a "save game" feature to keep track of your progress.
 
 [Presentation](https://docs.google.com/presentation/d/1k7knCmmO1kEKS9h-Jv0ILEvnWprIkRtQ5yjT10eqfnU/edit#slide=id.gf55102d9ea_0_0)
 
-[Specification](https://docs.google.com/document/d/1JnpS3SqjA0Fuwl9JQTIZZBq_HJ8KhAtqeXZ0GJTncJg/edit)
+[Specification](https://docs.google.com/document/d/1kYOjHXIt_FRSrJ8MU6k9Z3eEwlYIGOA5ldlD45vfQvQ/edit)
 
 [User Manual](https://docs.google.com/document/d/187rxaHK-NacAE2JPNyJLiX6GB1V6sRStFT_TIEypxL4/edit?usp=sharing)
 
