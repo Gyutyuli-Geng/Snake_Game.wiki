@@ -16,6 +16,8 @@ and a "save game" feature to keep track of your progress.
 
 [User Manual](https://docs.google.com/document/d/187rxaHK-NacAE2JPNyJLiX6GB1V6sRStFT_TIEypxL4/edit?usp=sharing)
 
+[Report](https://docs.google.com/document/d/1JnpS3SqjA0Fuwl9JQTIZZBq_HJ8KhAtqeXZ0GJTncJg/edit)
+
 ## Definition of the classes
 
 CollisionChecker: Checks if the head of the snake collides with the tail or a wall
