@@ -24,7 +24,7 @@ Draw: Draws the game
 
 Frame: creates the frame for the game
 
-Level: Contains the game features and the movement of the snake
+Level: Contains the game features and generating the apple
 
 LevelEditor: Contains the level editor functions
 
@@ -40,7 +40,7 @@ SaveData: File saving functions(level)
 
 SaveSettings: Saves settings into a file
 
-Snake: Snake related functions
+Snake: Snake related functions like movement
 
 Walls: Wall related functions
 
