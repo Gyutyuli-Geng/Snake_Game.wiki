@@ -1,0 +1,7 @@
+Welcome to the Snake_Game wiki!
+
+
+
+
+
+# SEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEGS
