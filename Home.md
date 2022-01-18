@@ -1,4 +1,4 @@
-Welcome to the Snake_Game wiki!
+#Welcome to the Snake_Game wiki!
 
 
 ## What is the function of the program?
