@@ -15,3 +15,37 @@ and a "save game" feature to keep track of your progress.
 [Specification](https://docs.google.com/document/d/1JnpS3SqjA0Fuwl9JQTIZZBq_HJ8KhAtqeXZ0GJTncJg/edit)
 
 [User Manual](https://docs.google.com/document/d/187rxaHK-NacAE2JPNyJLiX6GB1V6sRStFT_TIEypxL4/edit?usp=sharing)
+
+## Definition of the classes
+
+CollisionChecker: Checks if the head of the snake collides with the tail or a wall
+
+Draw: Draws the game
+
+Frame: creates the frame for the game
+
+Level: Contains the game features and the movement of the snake
+
+LevelEditor: Contains the level editor functions
+
+Menu: Main class
+
+Options: The options functions and the saving of said options
+
+Panel: Graphics functions
+
+ResourceManager: File handling
+
+SaveData: File saving functions(level)
+
+SaveSettings: Saves settings into a file
+
+Snake: Snake related functions
+
+Walls: Wall related functions
+
+test: Helper class for testing
+
+
+## Java doc
+
