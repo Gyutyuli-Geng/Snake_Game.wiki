@@ -18,7 +18,7 @@ and a "save game" feature to keep track of your progress.
 
 [Report](https://docs.google.com/document/d/1JnpS3SqjA0Fuwl9JQTIZZBq_HJ8KhAtqeXZ0GJTncJg/edit)
 
-##UML diagram
+## UML diagram
 
 ![umldiagram](https://github.com/Gyutyuli-Geng/Snake_Game/blob/main/saveuml.png)
 
@@ -62,6 +62,7 @@ The program tests its
 * The Move method
 * The playspace calculator
 
+## [Webpage](https://gutyuligang.wordpress.com/2021/10/01/links-go-br/)
 ## Java doc
 
 Java documentation is downloadable here [JAVADOC](https://github.com/Gyutyuli-Geng/Snake_Game/tree/main/javadoc)
