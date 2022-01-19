@@ -64,3 +64,4 @@ The program tests its
 
 ## Java doc
 
+Java documentation is downloadable here [JAVADOC](https://github.com/Gyutyuli-Geng/Snake_Game/tree/main/javadoc)
