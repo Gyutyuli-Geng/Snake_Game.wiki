@@ -19,7 +19,9 @@ and a "save game" feature to keep track of your progress.
 [Report](https://docs.google.com/document/d/1JnpS3SqjA0Fuwl9JQTIZZBq_HJ8KhAtqeXZ0GJTncJg/edit)
 
 ##UML diagram
+
 ![umldiagram](https://github.com/Gyutyuli-Geng/Snake_Game/blob/main/saveuml.png)
+
 ![uml](https://github.com/Gyutyuli-Geng/Snake_Game/blob/main/GameMain uml.png)
 
 ## Definition of the classes
