@@ -50,9 +50,11 @@ test: Helper class for testing
 
 ## Unit Test
 
-The program tests * its apple generator method
-* its collision detection algorithm
+The program tests its
+* apple generator method
+* collision detection algorithm
 * The Move method
 * The playspace calculator
+
 ## Java doc
 
