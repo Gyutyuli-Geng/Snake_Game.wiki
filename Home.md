@@ -22,7 +22,7 @@ and a "save game" feature to keep track of your progress.
 
 ![umldiagram](https://github.com/Gyutyuli-Geng/Snake_Game/blob/main/saveuml.png)
 
-![uml](https://github.com/Gyutyuli-Geng/Snake_Game/blob/main/GameMain uml.png)
+![uml](https://github.com/Gyutyuli-Geng/Snake_Game/blob/main/GameMain%20uml.png)
 
 ## Definition of the classes
 
